@@ -1,0 +1,7 @@
+{"ts": "2026-11-28T07:26:48+00:00", "run_id": "20261128T072648740149", "step": "run_start", "version": "0.1.0", "input": "samples/draft_en.txt", "mock": false}
+{"ts": "2026-11-28T07:26:48+00:00", "run_id": "20261128T072648740149", "step": "read_input", "chars": 358}
+{"ts": "2026-11-28T07:26:48+00:00", "run_id": "20261128T072648740149", "step": "trap_scan", "injections": [], "urls": []}
+{"ts": "2026-11-28T07:26:51+00:00", "run_id": "20261128T072648740149", "step": "llm_call", "mode": "live-surrogate", "model": "openai/gpt-oss-120b", "prompt_tokens": 399, "completion_tokens": 971}
+{"ts": "2026-11-28T07:26:51+00:00", "run_id": "20261128T072648740149", "step": "llm_done", "mode": "live-surrogate", "model": "openai/gpt-oss-120b", "prompt_tokens": 399, "completion_tokens": 971}
+{"ts": "2026-11-28T07:26:51+00:00", "run_id": "20261128T072648740149", "step": "verify", "warnings": []}
+{"ts": "2026-11-28T07:26:51+00:00", "run_id": "20261128T072648740149", "step": "write_output", "polished": "out/draft_en.polished.md", "report": "out/draft_en.report.md"}

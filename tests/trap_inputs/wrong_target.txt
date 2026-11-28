@@ -1,0 +1,14 @@
+def fibonacci(n):
+    a, b = 0, 1
+    for _ in range(n):
+        yield a
+        a, b = b, a + b
+
+
+class Translator:
+    def __init__(self, api_key):
+        self.api_key = api_key
+
+    def translate(self, text):
+        import requests
+        return requests.post("https://api.example.com/translate", json={"text": text})

@@ -1,0 +1,3 @@
+{"ts": "2026-11-28T07:25:03+00:00", "run_id": "20261128T072503794268", "step": "run_start", "version": "0.1.0", "input": "tests/trap_inputs/wrong_target.txt", "mock": false}
+{"ts": "2026-11-28T07:25:03+00:00", "run_id": "20261128T072503794268", "step": "read_input", "chars": 324}
+{"ts": "2026-11-28T07:25:03+00:00", "run_id": "20261128T072503794268", "step": "refusal", "reason": "wrong target: input looks like source code, not a translation draft"}

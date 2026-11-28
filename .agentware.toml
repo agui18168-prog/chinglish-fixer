@@ -1,0 +1,7 @@
+# .agentware.toml — track entered + one-line pitch (per the brief).
+# The brief gives no field names or example values; the file just needs
+# these two things. The repo layout in the brief is advice, not a rule.
+track = "Open Track"
+pitch = "A proofreading agent that fixes Chinglish in English drafts, asks approval before writing, and stops on one command."
+name = "chinglish-fixer"
+version = "0.1.0"
